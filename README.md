@@ -1,4 +1,4 @@
-# svrtk-gui
+# SVRTK-GUI
 
 Local browser interface for automated fetal brain MRI reconstruction and segmentation with
 [auto-proc-svrtk](https://github.com/SVRTK/auto-proc-svrtk). Runs on your own machine through Docker, so no data leave the computer.

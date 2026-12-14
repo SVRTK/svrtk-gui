@@ -164,4 +164,4 @@ def docker_check():
         return jsonify(docker=False, image=False, tag=TAG)
 
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=int(os.environ.get("SVRTK_PORT", 5000)), threaded=True)
+    app.run(host="127.0.0.1", port=int(os.environ.get("SVRTK_PORT", 5001)), threaded=True)

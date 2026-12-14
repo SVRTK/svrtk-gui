@@ -68,13 +68,6 @@ app.py              Flask backend: upload, job queue, docker run, download
 templates/index.html  GUI
 ```
 
-## Roadmap
-
-- [ ] Test end-to-end on Apple silicon
-- [ ] Input QC (stack count, orientation, GA range) before launch
-- [ ] Slice viewer for outputs
-- [ ] Packaged macOS app
-- [ ] Additional auto-proc-svrtk modules (reorientation, volumetry report)
 
 ## Acknowledgements and citation
 

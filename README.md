@@ -29,9 +29,6 @@ auto-brain-bounti-segmentation-fetal.sh <in> <out>
 
 ![3D brain segmentation tab](docs/screenshots/seg.png)
 
-**Acknowledgments**
-
-![Acknowledgments tab](docs/screenshots/ack.png)
 
 ## Input requirements (from auto-proc-svrtk)
 

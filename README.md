@@ -3,7 +3,7 @@
 Local browser interface for automated fetal brain MRI reconstruction and segmentation with
 [auto-proc-svrtk](https://github.com/SVRTK/auto-proc-svrtk). Runs on your own machine through Docker, so no data leave the computer.
 
-> **Status: prototype / placeholder.** The interface design is in `docs/prototype.html` (simulated run, no backend).
+> **Status: prototype .** .
 > The backend in `app.py` is an early, untested implementation. Research use only; not for diagnosis or any medical use.
 
 ## Features

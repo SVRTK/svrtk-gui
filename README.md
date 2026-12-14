@@ -1,4 +1,4 @@
-# SVRTK-local-GUI
+# svrtk-gui
 
 Local browser interface for automated fetal brain MRI reconstruction and segmentation with
 [auto-proc-svrtk](https://github.com/SVRTK/auto-proc-svrtk). Runs on your own machine through Docker, so no data leave the computer.
@@ -35,8 +35,8 @@ auto-brain-bounti-segmentation-fetal.sh <in> <out>
    (Intel/Linux: `fetalsvrtk/svrtk:general_auto_amd`; override with `SVRTK_TAG`.)
 3. Install and run:
    ```
-   git clone https://github.com/<your-org>/SVRTK-local-GUI.git
-   cd SVRTK-local-GUI
+   git clone https://github.com/SVRTK/svrtk-gui.git
+   cd svrtk-gui
    python3 -m venv .venv && source .venv/bin/activate
    pip install -r requirements.txt
    python app.py

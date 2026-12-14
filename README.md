@@ -3,8 +3,7 @@
 Local browser interface for automated fetal brain MRI reconstruction and segmentation with
 [auto-proc-svrtk](https://github.com/SVRTK/auto-proc-svrtk). Runs on your own machine through Docker, so no data leave the computer.
 
-> **Status: prototype / placeholder.** The interface design is in `docs/prototype.html` (simulated run, no backend).
-> The backend in `app.py` is an early, untested implementation. Research use only; not for diagnosis or any medical use.
+> **Status: under development.** Research use only; not for diagnosis or any medical use.
 
 ## Features
 
@@ -19,22 +18,6 @@ The GUI calls the following scripts inside the `fetalsvrtk/svrtk` container:
 auto-brain-reconstruction-2026.sh   <in> <out> 1 <slice thickness, 3.0> <resolution, 0.8> 1
 auto-brain-bounti-segmentation-fetal.sh <in> <out>
 ```
-
-## Interface (prototype mock-up)
-
-Screenshots of `docs/prototype.html` (simulated run).
-
-**3D brain SVR**
-
-![3D brain SVR tab](docs/screenshots/recon.png)
-
-**3D brain segmentation**
-
-![3D brain segmentation tab](docs/screenshots/seg.png)
-
-**Acknowledgments**
-
-![Acknowledgments tab](docs/screenshots/ack.png)
 
 ## Input requirements (from auto-proc-svrtk)
 
@@ -72,8 +55,6 @@ Screenshots of `docs/prototype.html` (simulated run).
 ```
 app.py              Flask backend: upload, job queue, docker run, download
 templates/index.html  GUI
-docs/prototype.html   Standalone GUI mock-up (simulated run)
-docs/screenshots/     PNGs used in this README
 ```
 
 ## Roadmap

@@ -19,6 +19,20 @@ auto-brain-reconstruction-2026.sh   <in> <out> 1 <slice thickness, 3.0> <resolut
 auto-brain-bounti-segmentation-fetal.sh <in> <out>
 ```
 
+## Interface
+
+**3D brain SVR**
+
+![3D brain SVR tab](docs/screenshots/recon.png)
+
+**3D brain segmentation**
+
+![3D brain segmentation tab](docs/screenshots/seg.png)
+
+**Acknowledgments**
+
+![Acknowledgments tab](docs/screenshots/ack.png)
+
 ## Input requirements (from auto-proc-svrtk)
 
 - Reconstruction: more than 5-6 stacks, full ROI coverage, 21-40 weeks GA, singleton, 0.55 / 1.5 / 3T, TE 80-180 ms
